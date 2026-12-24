@@ -1,10 +1,5 @@
 # scRNAseq-system-immunology-demo-2026102809
 
-## Author
-
-- Name: 刘静云
-- Student ID: 2026102809
-
 ## Project overview
 
 This repository contains R scripts for a basic scRNA-seq analysis workflow using Seurat.

@@ -4,11 +4,6 @@
 
 scRNAseq-system-immunology-demo-2026102809
 
-## Author
-
-- Name: 刘静云
-- Student ID: 2026102809
-
 ## Research field
 
 Medical omics and systems immunology
